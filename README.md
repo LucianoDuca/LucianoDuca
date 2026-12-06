@@ -30,11 +30,11 @@ The engine we use to make videos for our clients, now open to everyone. Write a 
 | **CEP Cuyo** · futures studies association, Mendoza | Website 5.0 and a newsletter panel · [cepcuyo.org](https://www.cepcuyo.org) |
 | **Reisim Potrero** · driving simulation center, San Luis | Online booking system, live and taking bookings |
 | **Ferretería Los Tamarindos** · hardware store, Mendoza | Point of sale system |
-| **Allegra** · importer | Online product catalog |
-| **Instituto San Vicente** · school, San Luis | Website and promo video |
+| **Allegra** · importer | Online product catalog · [web](https://allegra-catalogo.vercel.app/) · [mobile](https://allegra-celular-tau.vercel.app/) |
+| **Instituto San Vicente** · school, San Luis | Website and promo video · [institutosanvicente.com](https://www.institutosanvicente.com/) |
 | **Hostería Cerro Azul** · mountain inn | Official website |
 | **Luciano Rinaldi** · psychologist | Professional website and presentation video |
-| **Fiambrería Duca** · my family's deli | [Barcode POS](https://github.com/LucianoDuca/POS---Fiambreriaa-Duca), my first real program, in daily use |
+| **Fiambrería Duca** · my family's deli | [Barcode POS](https://github.com/LucianoDuca/POS---Fiambreriaa-Duca), my first real program, and a web app that runs in the shop every day |
 
 ## 🧰 Stack
 
