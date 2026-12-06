@@ -33,7 +33,7 @@ The engine we use to make videos for our clients, now open to everyone. Write a 
 | **Allegra** · importer | Online product catalog · [web](https://allegra-catalogo.vercel.app/) · [mobile](https://allegra-celular-tau.vercel.app/) |
 | **Instituto San Vicente** · school, San Luis | Website and promo video · [institutosanvicente.com](https://www.institutosanvicente.com/) |
 | **Hostería Cerro Azul** · mountain inn | Official website |
-| **Luciano Rinaldi** · psychologist | Professional website and presentation video |
+| **Luciano Rinaldi** · psychologist | Professional website and presentation video · [lucianorinaldi.com](https://www.lucianorinaldi.com/) |
 | **Fiambrería Duca** · my family's deli | [Barcode POS](https://github.com/LucianoDuca/POS---Fiambreriaa-Duca), my first real program, and a web app that runs in the shop every day |
 
 ## 🧰 Stack
