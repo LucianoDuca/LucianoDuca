@@ -1,23 +1,42 @@
-<h1 align="left">Hi, I'm Luciano 👋</h1>
+<div align="center">
 
-**Self-taught developer from Mendoza, Argentina · Founder of [Vectyo](https://vectyo-landing-page.vercel.app)**
+<img src="https://raw.githubusercontent.com/LucianoDuca/vectyo-motion/main/docs/media/01-trailer.gif" width="220" align="right" alt="Made with Vectyo Motion">
 
-Vectyo is an open community of developers, designers and creators who work with AI.
-We build websites, web apps, video tools and automations for small businesses in Latin America:
-the barbershops, shops, clinics and family businesses that usually can't afford an agency.
+</div>
 
-> 🇦🇷 *Soy programador autodidacta. Con Vectyo construimos webs, software y herramientas con IA para que los negocios chicos tengan lo mismo que los grandes.*
+# Hi, I'm Luciano 👋
 
----
+**Founder of [Vectyo](https://vectyo-landing-page.vercel.app)** · self-taught developer from Mendoza, Argentina
 
-### 🛠️ What I build
+**Vectyo** is an open community of developers, designers and creators who build with AI.
+We make websites, booking and sales systems, video and automations for **small businesses in Argentina**:
+the shops, clinics, schools and family businesses that usually can't afford an agency.
+Claude Code is at the core of how we design, code and ship.
 
-- **Web apps & sites** for real businesses, shipped to production
-- **Point of sale & internal tools**: my first program is a barcode POS that runs in my family's shop
-- **AI workflows**: Claude Code is at the core of how we design, code and produce content
-- **Motion graphics & 3D video tools** with GSAP and three.js
+> 🇦🇷 *Con Vectyo construimos webs, sistemas y videos con IA para que los negocios chicos tengan lo mismo que los grandes.*
 
-### 🧰 Stack
+<br clear="right">
+
+## ⭐ Open source
+
+### [Vectyo Motion](https://github.com/LucianoDuca/vectyo-motion): JSON in, motion graphics out
+The engine we use to make videos for our clients, now open to everyone. Write a `video.json`, get an animated MP4 for Reels, TikTok or YouTube, with music and your brand.
+13 scene types · 6 themes · 4 formats · built for AI agents · [try it in your browser](https://lucianoduca.github.io/vectyo-motion/playground.html)
+
+## 🏪 Built with Vectyo for real businesses
+
+| Client | What we built |
+|---|---|
+| **CEP Cuyo** · futures studies association, Mendoza | Website 5.0 and a newsletter panel · [cepcuyo.org](https://www.cepcuyo.org) |
+| **Reisim Potrero** · driving simulation center, San Luis | Online booking system, live and taking bookings |
+| **Ferretería Los Tamarindos** · hardware store, Mendoza | Point of sale system |
+| **Allegra** · importer | Online product catalog |
+| **Instituto San Vicente** · school, San Luis | Website and promo video |
+| **Hostería Cerro Azul** · mountain inn | Official website |
+| **Luciano Rinaldi** · psychologist | Professional website and presentation video |
+| **Fiambrería Duca** · my family's deli | [Barcode POS](https://github.com/LucianoDuca/POS---Fiambreriaa-Duca), my first real program, in daily use |
+
+## 🧰 Stack
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
@@ -30,23 +49,11 @@ the barbershops, shops, clinics and family businesses that usually can't afford 
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude_Code-D97757?style=flat&logo=claude&logoColor=white)
 
-### 🚀 Live projects
+## 🌱 Now
 
-| Project | What it is | Live |
-|---|---|---|
-| [POS Fiambrería](https://github.com/LucianoDuca/POS---Fiambreriaa-Duca) | Point of sale with barcode scanner and built-in database, in daily use at a family shop | — |
-| [App Fiambrería](https://github.com/LucianoDuca/app-web-fiambreria) | Web app for a deli | [↗](https://app-web-fiambreria.vercel.app) |
-| [GoRugby](https://github.com/LucianoDuca/GoRugby-Project) | Rugby platform | [↗](https://gorugby.vercel.app) |
-| [GEMS](https://github.com/LucianoDuca/GEMS) | Demo web app | [↗](https://gems-demo-app.vercel.app) |
-| [Instituto San Vicente](https://github.com/LucianoDuca/Instituto-San-Vicente-5-20) | School website | [↗](https://instituto-san-vicente.vercel.app) |
-| [Allegra](https://github.com/LucianoDuca/Pagina-web---allegra-importadora---catalogo) | Product catalog for an importer | [↗](https://pagina-web-allegra-importadora-cata.vercel.app) |
-| [ChePicadas](https://github.com/LucianoDuca/ChePicadas---Pagina-Web) | Website for a food business | [↗](https://che-picadas-pagina-web.vercel.app) |
-| [Psicología](https://github.com/LucianoDuca/Luciano-Rinaldi-Psicoan-lisis) | Website for a psychologist | [↗](https://luciano-rinaldi-psicologia-web.vercel.app) |
-
-### 🌱 Working on now
-
-Open-sourcing the tools we use at Vectyo, so other freelancers and small studios in Latin America can use them too.
+- Growing the Vectyo community and opening more of the tools we use every day
+- Booking, POS and loyalty systems for small businesses, built fast with AI agents
 
 ---
 
-📸 [Instagram](https://www.instagram.com/lucianoducca_/) · 🌐 [Vectyo](https://vectyo-landing-page.vercel.app)
+🌐 [Vectyo](https://vectyo-landing-page.vercel.app) · 📸 [Instagram](https://www.instagram.com/lucianoducca_/)
